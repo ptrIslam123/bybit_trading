@@ -1,0 +1,25 @@
+# === Rust ===
+target/
+Cargo.lock              # можно оставить, если делаете библиотеку
+**/*.rs.bk
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Секреты ===
+resources/keys/
+*.key
+*.pem
+.env
+
+# === Логи / временные файлы ===
+*.log
+*.tmp
